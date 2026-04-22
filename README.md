@@ -1,16 +1,56 @@
-# React + Vite
+# Mini React Project 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beginner-friendly React project built while learning React Core concepts.
 
-Currently, two official plugins are available:
+## 📸 Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+(Add a screenshot of your app here)
+<img width="1366" height="547" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/d2a9fce1-5b6d-4434-a2c4-cc173459c50b" />
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Counter App
+- Increase count
+- Decrease count
+- Reset count
+
+### Task Tracker
+- Add tasks
+- Mark tasks as completed
+- Delete tasks
+
+## 🛠️ Built With
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+## 📚 Concepts Practiced
+
+- Components
+- JSX
+- Props
+- useState
+- Events
+- List Rendering with `map()`
+- Conditional Styling
+
+## 📂 Project Structure
+
+src/
+components/
+Counter.jsx
+TaskTracker.jsx
+App.jsx
+App.css
+
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/react-mini-project.git
